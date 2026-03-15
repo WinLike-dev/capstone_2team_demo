@@ -1,0 +1,18 @@
+# Claude Code
+.claude/
+.playwright/
+
+# Planning (optional - remove if you want to track)
+.planning/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
